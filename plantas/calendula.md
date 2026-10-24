@@ -1,6 +1,6 @@
 # Caléndula
 
-![Caléndula](../images/flores_caléndula_copete_alhelí.jpg)
+![Caléndula](../images/calendula.jpg)
 
 ### 📋 Ficha Técnica de Cultivo
 

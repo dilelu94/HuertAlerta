@@ -1,6 +1,6 @@
 # Lechuga morada
 
-![Lechuga morada](../images/lechuga_crespa.jpg)
+![Lechuga morada](../images/lechuga_morada.jpg)
 
 ### 📋 Ficha Técnica de Cultivo
 

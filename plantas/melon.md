@@ -1,6 +1,6 @@
 # Melón
 
-![Melón](../images/melón_sandía_crimson_sweet.jpg)
+![Melón](../images/melon.jpg)
 
 ### 📋 Ficha Técnica de Cultivo
 

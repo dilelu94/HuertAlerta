@@ -1,6 +1,6 @@
 # Alelí de Mahón
 
-![Alelí de Mahón](../images/flores_caléndula_copete_alhelí.jpg)
+![Alelí de Mahón](../images/aleli.jpg)
 
 ### 📋 Ficha Técnica de Cultivo
 

@@ -1,6 +1,6 @@
 # Melón / Sandía (Crimson Sweet)
 
-![Melón / Sandía (Crimson Sweet)](../images/melón_sandía_crimson_sweet.jpg)
+![Melón / Sandía (Crimson Sweet)](../images/sandia.jpg)
 
 ### 📋 Ficha Técnica de Cultivo
 

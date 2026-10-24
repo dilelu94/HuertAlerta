@@ -1,6 +1,6 @@
 # Habas
 
-![Habas](../images/arveja.jpg)
+![Habas](../images/habas.jpg)
 
 ### 📋 Ficha Técnica de Cultivo
 

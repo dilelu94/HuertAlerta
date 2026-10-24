@@ -1,6 +1,6 @@
 # Repollo colorado
 
-![Repollo colorado](../images/repollos_blanco_colorado.jpg)
+![Repollo colorado](../images/repollo_colorado.jpg)
 
 ### 📋 Ficha Técnica de Cultivo
 
