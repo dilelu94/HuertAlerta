@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Solanaceae
+* 🌱 **Germinación:** 6-10 días (~20-26°C)
 * 🕒 **Tiempo hasta la cosecha:** ~75 días
 * 📦 **Stock disponible:** 1 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre
-* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
+* ⚠️ **Método de siembra / Maceta:** Ideal en maceta (100-200g) / almácigo
 
 ---
 

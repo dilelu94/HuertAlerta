@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Lamiaceae
+* 🌱 **Germinación:** 5-8 días (~20-25°C)
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 30 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre
-* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
+* ⚠️ **Método de siembra / Maceta:** Ideal en maceta (100-200g) / almácigo
 
 ---
 

@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Fabaceae (Leguminosas)
+* 🌱 **Germinación:** 8-14 días (~10-18°C)
 * 🕒 **Tiempo hasta la cosecha:** ~105 días
 * 📦 **Stock disponible:** 12 semillas / unidades
 * 📅 **Meses de siembra:** Marzo, Abril, Mayo, Junio, Julio, Agosto
-* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
+* ⚠️ **Método de siembra / Maceta:** Directa a tierra recomendada
 
 ---
 

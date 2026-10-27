@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Cucurbitaceae
+* 🌱 **Germinación:** 5-8 días (~20-28°C)
 * 🕒 **Tiempo hasta la cosecha:** ~120 días
 * 📦 **Stock disponible:** 30 semillas / unidades
 * 📅 **Meses de siembra:** Septiembre, Octubre, Noviembre, Diciembre
-* ⚠️ **Método de siembra / Desplante:** Acepta maceta (150-200g) o directa
+* ⚠️ **Método de siembra / Maceta:** Acepta maceta (150-200g) o directa
 
 ---
 

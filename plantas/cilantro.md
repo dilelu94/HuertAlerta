@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Apiaceae
+* 🌱 **Germinación:** 7-12 días (~15-20°C)
 * 🕒 **Tiempo hasta la cosecha:** ~40 días
 * 📦 **Stock disponible:** 20 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Marzo, Abril, Mayo
-* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
+* ⚠️ **Método de siembra / Maceta:** Directa a tierra recomendada
 
 ---
 

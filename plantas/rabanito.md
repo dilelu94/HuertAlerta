@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Brassicaceae
+* 🌱 **Germinación:** 3-5 días (~15-22°C)
 * 🕒 **Tiempo hasta la cosecha:** ~30 días
 * 📦 **Stock disponible:** 40 semillas / unidades
 * 📅 **Meses de siembra:** Enero, Febrero, Marzo, Abril, Mayo, Junio, Julio, Agosto, Septiembre, Octubre, Noviembre, Diciembre
-* ⚠️ **Método de siembra / Desplante:** Solo directa a tierra (NO trasplantar)
+* ⚠️ **Método de siembra / Maceta:** Solo directa a tierra (NO trasplantar)
 
 ---
 

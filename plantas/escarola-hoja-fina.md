@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Asteraceae
+* 🌱 **Germinación:** 6-10 días (~15-20°C)
 * 🕒 **Tiempo hasta la cosecha:** ~80 días
 * 📦 **Stock disponible:** 1 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Mayo, Agosto, Septiembre
-* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
+* ⚠️ **Método de siembra / Maceta:** Acepta maceta (100-200g) o directa
 
 ---
 

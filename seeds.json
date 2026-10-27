@@ -18,7 +18,9 @@
     "stock": 2000,
     "observations": "🌱 Siembra directa recomendada a tierra para siembras densas o líneas continuas. Si se usa maceta, sembrar grupitos y pasar el cepellón entero sin separar. Cosecha continua de hojas.",
     "image_path": "images/rúcula.png",
-    "id": 1
+    "id": 1,
+    "germination_days": "3-6",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Espinaca",
@@ -36,7 +38,9 @@
     "stock": 50,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Sembrar 2-3 semillas por maceta y trasplantar con cepellón entero al tener 4 hojas verdaderas. Prefiere el frío de otoño-invierno.",
     "image_path": "images/espinaca.jpg",
-    "id": 2
+    "id": 2,
+    "germination_days": "7-12",
+    "germination_temp": "10-18°C"
   },
   {
     "name": "Acelga",
@@ -60,7 +64,9 @@
     "stock": 30,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Tolera muy bien el trasplante si no se desmorona el pan de tierra. Cosechar hojas externas para producción continua.",
     "image_path": "images/acelga.jpg",
-    "id": 3
+    "id": 3,
+    "germination_days": "7-10",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Achicoria Radicheta",
@@ -84,7 +90,9 @@
     "stock": 100,
     "observations": "🌱 Siembra directa recomendada a tierra (al voleo o líneas densas). Si se inicia en maceta, pasar la mata entera sin separar raíces. Muy rústica, rebrota tras cada corte.",
     "image_path": "images/achicoria_radicheta.jpg",
-    "id": 4
+    "id": 4,
+    "germination_days": "5-8",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Escarola",
@@ -103,7 +111,9 @@
     "stock": 50,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Desarrollar plantín con 4-5 hojas en maceta y trasplantar con cepellón entero a 30 cm en tierra. Ideal ensaladas de invierno.",
     "image_path": "images/achicoria_radicheta.jpg",
-    "id": 5
+    "id": 5,
+    "germination_days": "6-10",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Apio",
@@ -122,7 +132,9 @@
     "stock": 50,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas diminutas de germinación lenta (15-20 días); criar en maceta y trasplantar a tierra con cepellón firme. Requiere tierra húmeda y rica.",
     "image_path": "images/apio.jpg",
-    "id": 6
+    "id": 6,
+    "germination_days": "14-21",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Arveja",
@@ -139,7 +151,9 @@
     "stock": 8,
     "observations": "🌱 Siembra directa a tierra recomendada. Las leguminosas tienen raíces sensibles; si se usa maceta de 150-200g, trasplantar a las 2 semanas con cepellón intacto sin romper raíz. Plantar con tutores para trepar.",
     "image_path": "images/arveja.jpg",
-    "id": 7
+    "id": 7,
+    "germination_days": "7-12",
+    "germination_temp": "10-18°C"
   },
   {
     "name": "Brócoli",
@@ -155,7 +169,9 @@
     "stock": 30,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Permite cuidar el plantín de orugas y caracoles; trasplantar a tierra con 4-5 hojas verdaderas con cepellón firme.",
     "image_path": "images/brócoli.jpg",
-    "id": 8
+    "id": 8,
+    "germination_days": "5-8",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Coliflor",
@@ -171,7 +187,9 @@
     "stock": 30,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar plántula fuerte en maceta antes de llevar a tierra definitiva. Tapar la pella con sus propias hojas para mantenerla blanca.",
     "image_path": "images/coliflor.jpg",
-    "id": 9
+    "id": 9,
+    "germination_days": "5-8",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Cebolla de Verdeo",
@@ -192,7 +210,9 @@
     "stock": 40,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En macetita sembrar de a 4-6 semillas juntas y trasplantar el grupito entero con cepellón a tierra.",
     "image_path": "images/cebolla_de_verdeo.jpg",
-    "id": 10
+    "id": 10,
+    "germination_days": "8-12",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Cebolla Morada / Valenciana",
@@ -208,7 +228,9 @@
     "stock": 80,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa. Conviene hacer almácigo o macetita y trasplantar a tierra cuando el tallo tenga el grosor de un lápiz. Cosechar al doblarse el cuello.",
     "image_path": "images/cebolla_morada.png",
-    "id": 11
+    "id": 11,
+    "germination_days": "10-14",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Chaucha",
@@ -224,7 +246,9 @@
     "stock": 12,
     "observations": "🌱 Siembra directa a tierra recomendada. Semilla grande que sufre el quiebre de raíces. Si se adelanta en maceta de 150-200g para evitar heladas, pasar a tierra apenas tenga el primer par de hojas sin tocar raíz.",
     "image_path": "images/chaucha.jpg",
-    "id": 12
+    "id": 12,
+    "germination_days": "6-10",
+    "germination_temp": "18-25°C"
   },
   {
     "name": "Hinojo",
@@ -241,7 +265,9 @@
     "stock": 50,
     "observations": "🌱 Siembra directa a tierra recomendada. Raíz pivotante sensible; si se inicia en maceta de 200g, trasplantar rápido antes de que la raíz toque el fondo y sin desarmar el pan de tierra.",
     "image_path": "images/hinojo.jpg",
-    "id": 13
+    "id": 13,
+    "germination_days": "8-12",
+    "germination_temp": "16-22°C"
   },
   {
     "name": "Maíz Dulce",
@@ -257,7 +283,9 @@
     "stock": 12,
     "observations": "🌱 Siembra directa a tierra recomendada. Sembrar en bloques en tierra para polinización por viento. Si se inicia en maceta, trasplantar antes de los 15 días con todo el cepellón.",
     "image_path": "images/maíz_dulce.jpg",
-    "id": 14
+    "id": 14,
+    "germination_days": "5-8",
+    "germination_temp": "20-28°C"
   },
   {
     "name": "Melón / Sandía (Crimson Sweet)",
@@ -272,7 +300,9 @@
     "stock": 10,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Excelente en macetita bajo techo para ganar 3 semanas en primavera; trasplantar con cepellón entero cuando haya calor y sol pleno.",
     "image_path": "images/sandia.jpg",
-    "id": 15
+    "id": 15,
+    "germination_days": "6-10",
+    "germination_temp": "22-28°C"
   },
   {
     "name": "Pepino",
@@ -287,7 +317,9 @@
     "stock": 15,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta adelanta la cosecha; trasplantar muy suavemente con cepellón intacto porque sus raíces son tiernas y sensibles.",
     "image_path": "images/pepino.jpg",
-    "id": 16
+    "id": 16,
+    "germination_days": "5-8",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Puerro",
@@ -306,7 +338,9 @@
     "stock": 30,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo profundo. Sembrar varios juntos, trasplantar a tierra en zanja cuando tengan grosor de fideo/lápiz y aporcar la base para blanquear.",
     "image_path": "images/puerro.jpg",
-    "id": 17
+    "id": 17,
+    "germination_days": "10-15",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Rabanito",
@@ -330,7 +364,9 @@
     "stock": 40,
     "observations": "🌱 Solo directa a tierra (NO tolera maceta previa para trasplante). El rabanito engrosa su raíz desde el día 10; si se trasplanta se quiebra o deforma. Sembrar directo en surco.",
     "image_path": "images/rabanito.jpg",
-    "id": 18
+    "id": 18,
+    "germination_days": "3-5",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Remolacha",
@@ -354,7 +390,9 @@
     "stock": 20,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta trasplantar temprano (con 3 hojas) y con cepellón entero sin perturbar raíz para que engrose redonda.",
     "image_path": "images/remolacha.jpg",
-    "id": 19
+    "id": 19,
+    "germination_days": "7-10",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Repollos (Blanco / Colorado)",
@@ -370,7 +408,9 @@
     "stock": 60,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Facilita proteger el plantín las primeras semanas; trasplantar a tierra firme con buen abono a 40 cm de distancia.",
     "image_path": "images/repollos_blanco_colorado.jpg",
-    "id": 20
+    "id": 20,
+    "germination_days": "5-8",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Zanahoria",
@@ -394,7 +434,9 @@
     "stock": 100,
     "observations": "🌱 Solo directa a tierra (NO tolera maceta previa para trasplante). Su raíz pivotante se deforma o bifurca si se trasplanta. Sembrar directo superficial en tierra suelta y húmeda.",
     "image_path": "images/zanahoria.jpg",
-    "id": 21
+    "id": 21,
+    "germination_days": "10-15",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Zapallos (Anco / Plomo / Zucchini / Mix)",
@@ -410,7 +452,9 @@
     "stock": 13,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy útil en maceta para adelantar siembras de primavera; trasplantar a tierra con cepellón intacto a pleno sol.",
     "image_path": "images/zapallos_anco_plomo_zucchini_mix.jpg",
-    "id": 22
+    "id": 22,
+    "germination_days": "5-8",
+    "germination_temp": "20-28°C"
   },
   {
     "name": "Frutos (Frutilla / Arándano / Frambuesa / Uva)",
@@ -425,7 +469,9 @@
     "stock": 200,
     "observations": "🪴 Maceta inicial profunda o contenedor primero. Mantener en maceta hasta formar buen sistema radicular leñoso antes de llevar a tierra definitiva.",
     "image_path": "images/frutos_rojos_vid_frutilla_arándano_frambuesa_uva.jpg",
-    "id": 23
+    "id": 23,
+    "germination_days": "20-30",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Arvejilla (Flor)",
@@ -441,7 +487,9 @@
     "stock": 40,
     "observations": "🌱 Directa a tierra recomendada o maceta de 150-200g. Trepadora perfumada; si se usa maceta inicial, pasar a tierra antes de que enrede sus zarcillos sin tocar raíz.",
     "image_path": "images/arvejilla.png",
-    "id": 24
+    "id": 24,
+    "germination_days": "10-14",
+    "germination_temp": "12-18°C"
   },
   {
     "name": "Espinaca Frutilla (Blitum capitatum)",
@@ -458,7 +506,9 @@
     "stock": 11,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Trasplantar con cepellón intacto cuando tenga 4 hojas. Requiere clima fresco, se espiga con calor intenso.",
     "id": 25,
-    "image_path": "images/espinaca.jpg"
+    "image_path": "images/espinaca.jpg",
+    "germination_days": "7-12",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Habas",
@@ -476,7 +526,9 @@
     "stock": 12,
     "observations": "🌱 Siembra directa a tierra recomendada. Semilla grande que desarrolla raíz profunda rápidamente. Si se usa maceta, pasar a tierra a los 10 días con cepellón entero. Tolera frío.",
     "id": 26,
-    "image_path": "images/habas.jpg"
+    "image_path": "images/habas.jpg",
+    "germination_days": "8-14",
+    "germination_temp": "10-18°C"
   },
   {
     "name": "Tomate cherry Mini Kumato",
@@ -492,7 +544,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Sembrar a cubierto en primavera; repicar o trasplantar a tierra con 5-6 hojas enterrando parte del tallo para generar raíces extra.",
     "id": 27,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Tomate cherry Minibell Azul",
@@ -508,7 +562,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar plantín fuerte con buen sol; pasar a tierra fértil o maceta grande tras las heladas.",
     "id": 28,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Tomate cherry Cereza Sueco",
@@ -524,7 +580,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Iniciar en maceta individual y llevar a tierra con cepellón bien enraizado y tutor preparado.",
     "id": 29,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Tomate cherry Dátil Amarillo",
@@ -540,7 +598,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Germinar en maceta protegida del frío y trasplantar a tierra a pleno sol cuando pasen los fríos.",
     "id": 30,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Tomate cherry Perita Naranja",
@@ -556,7 +616,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar en maceta de 100-200g y trasplantar a tierra enterrando hasta las primeras hojas para mayor anclaje.",
     "id": 31,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Tomate redondo racimo",
@@ -572,7 +634,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Indispensable inicio en macetita para llegar a primavera con planta robusta lista para tutorar en tierra.",
     "id": 32,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Tomate perita (Río Grande)",
@@ -588,7 +652,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Iniciar en maceta individual; trasplantar a tierra cuando el tallo esté firme y leñoso.",
     "id": 33,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Mix Tomates reliquia",
@@ -604,7 +670,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Cuidar plántulas en macetita bajo abrigo antes de trasplantar a tierra con compost maduro.",
     "id": 34,
-    "image_path": "images/tomate.jpg"
+    "image_path": "images/tomate.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Morrón rojo (California)",
@@ -620,7 +688,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Exige calor (22-28°C) para brotar. Mantener en maceta hasta tener 6 hojas y pasar a tierra con calor establecido.",
     "id": 35,
-    "image_path": "images/morron_rojo.png"
+    "image_path": "images/morron_rojo.png",
+    "germination_days": "8-14",
+    "germination_temp": "22-28°C"
   },
   {
     "name": "Mix Ajíes picantes",
@@ -636,7 +706,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas lentas en brotar. Criar en maceta protegida y pasar a tierra con cepellón intacto al inicio del verano.",
     "id": 36,
-    "image_path": "images/morron_rojo.png"
+    "image_path": "images/morron_rojo.png",
+    "germination_days": "10-18",
+    "germination_temp": "24-28°C"
   },
   {
     "name": "Berenjena (Florida Market)",
@@ -652,7 +724,9 @@
     "stock": 1,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Muy friolenta al inicio; mantener en maceta de 150-200g con sol y trasplantar a tierra sin romper cepellón.",
     "id": 37,
-    "image_path": "images/berenjena.jpg"
+    "image_path": "images/berenjena.jpg",
+    "germination_days": "8-14",
+    "germination_temp": "22-28°C"
   },
   {
     "name": "Escarola (hoja fina)",
@@ -670,7 +744,9 @@
     "stock": 1,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta armar plantines con 4 hojas y trasplantar a tierra a 25-30 cm con cepellón entero. Soporta bien el frío.",
     "id": 38,
-    "image_path": "images/achicoria_radicheta.jpg"
+    "image_path": "images/achicoria_radicheta.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Copete gigante",
@@ -686,7 +762,9 @@
     "stock": 1,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En macetita germina en 4-6 días y es facilísima de trasplantar con cepellón a los bordes de la huerta contra plagas.",
     "id": 39,
-    "image_path": "images/copete.jpg"
+    "image_path": "images/copete.jpg",
+    "germination_days": "4-7",
+    "germination_temp": "20-24°C"
   },
   {
     "name": "Alelí de Mahón",
@@ -704,7 +782,9 @@
     "stock": 1,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta sembrar de a 3-4 semillas y llevar a tierra en pequeños manojos con cepellón intacto.",
     "id": 40,
-    "image_path": "images/aleli.jpg"
+    "image_path": "images/aleli.jpg",
+    "germination_days": "7-12",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Caléndula",
@@ -722,7 +802,9 @@
     "stock": 1,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Germina con gran facilidad; trasplantar a tierra con 4 hojas verdaderas y cepellón firme. Repele pulgones.",
     "id": 41,
-    "image_path": "images/calendula.jpg"
+    "image_path": "images/calendula.jpg",
+    "germination_days": "7-12",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Orégano",
@@ -741,7 +823,9 @@
     "stock": 40,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas diminutas; criar en maceta protegida hasta formar plantita leñosa antes de plantar en tierra. Perenne y rústica.",
     "id": 42,
-    "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg"
+    "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg",
+    "germination_days": "10-15",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Albahaca genovesa",
@@ -757,7 +841,9 @@
     "stock": 30,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Muy sensible a heladas. Iniciar en maceta con calor y pasar a tierra junto a tomates sin romper cepellón.",
     "id": 43,
-    "image_path": "images/albahacas_genovesa_morada.jpg"
+    "image_path": "images/albahacas_genovesa_morada.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "20-25°C"
   },
   {
     "name": "Albahaca morada",
@@ -773,7 +859,9 @@
     "stock": 20,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Exige calor. Trasplantar con cepellón entero cuando la planta mida 10-12 cm a pleno sol.",
     "id": 44,
-    "image_path": "images/albahacas_genovesa_morada.jpg"
+    "image_path": "images/albahacas_genovesa_morada.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "20-25°C"
   },
   {
     "name": "Tomillo",
@@ -791,7 +879,9 @@
     "stock": 50,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Crecimiento inicial lento; desarrollar en maceta hasta formar ramitas leñosas antes de pasar a tierra bien drenada.",
     "id": 45,
-    "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg"
+    "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg",
+    "germination_days": "12-18",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Cilantro",
@@ -809,7 +899,9 @@
     "stock": 20,
     "observations": "🌱 Siembra directa a tierra recomendada. Raíz pivotante que si se estresa induce floración prematura. Si se usa maceta de 100-200g, sembrar 3-5 semillas juntas y pasar a tierra con cepellón entero a las 2 semanas.",
     "id": 46,
-    "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg"
+    "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg",
+    "germination_days": "7-12",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Perejil liso",
@@ -827,7 +919,9 @@
     "stock": 30,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. ¡Es fácil de trasplantar si no se tocan raíces! Sembrar 3 a 5 semillas por macetita y trasplantar TODO el cepellón entero a tierra con 3-4 hojas verdaderas.",
     "id": 47,
-    "image_path": "images/aromáticas_perejil_liso_rizado.jpg"
+    "image_path": "images/aromáticas_perejil_liso_rizado.jpg",
+    "germination_days": "15-25",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Perejil rizado",
@@ -845,7 +939,9 @@
     "stock": 20,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Igual que el liso: sembrar en grupitos en macetita de 100-200g y trasplantar el pan de tierra completo sin desmoronar para cuidar su raíz.",
     "id": 48,
-    "image_path": "images/aromáticas_perejil_liso_rizado.jpg"
+    "image_path": "images/aromáticas_perejil_liso_rizado.jpg",
+    "germination_days": "15-25",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Melisa",
@@ -863,7 +959,9 @@
     "stock": 30,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Desarrolla muy bien en maceta inicial y tolera excelente el trasplante a tierra una vez establecida. Aroma a limón.",
     "id": 49,
-    "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg"
+    "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg",
+    "germination_days": "10-15",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Anís verde",
@@ -878,7 +976,9 @@
     "stock": 15,
     "observations": "🌱 Directa a tierra recomendada o maceta con cepellón intacto. Pertenece a las apiáceas con raíz delicada; si se inicia en maceta, pasar a tierra rápido sin desmoronar la tierra.",
     "id": 50,
-    "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg"
+    "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg",
+    "germination_days": "10-14",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Fenogreco",
@@ -895,7 +995,9 @@
     "stock": 15,
     "observations": "🌱 Siembra directa a tierra recomendada. Germina con gran rapidez y no requiere almácigo. Aporta nitrógeno al suelo. Hojas y semillas comestibles.",
     "id": 51,
-    "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg"
+    "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg",
+    "germination_days": "4-7",
+    "germination_temp": "18-24°C"
   },
   {
     "name": "Manzanilla",
@@ -912,7 +1014,9 @@
     "stock": 50,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Semilla pequeña; se puede criar en maceta y trasplantar en mata a tierra fértil. Flores medicinales.",
     "id": 52,
-    "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg"
+    "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg",
+    "germination_days": "7-12",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Eneldo",
@@ -929,7 +1033,9 @@
     "stock": 20,
     "observations": "🌱 Solo directa a tierra (NO tolera trasplante a raíz desnuda). Raíz pivotante quebradiza; trasplantarlo suele provocar espigado inmediato o marchitez. Sembrar directo en tierra.",
     "id": 53,
-    "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg"
+    "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg",
+    "germination_days": "10-14",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Ciboulette",
@@ -948,7 +1054,9 @@
     "stock": 15,
     "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Sembrar en matas de 6-8 semillas por maceta y trasplantar el manojo entero con cepellón; enraíza con gran facilidad.",
     "id": 54,
-    "image_path": "images/especiales_ciboulette_mostaza_blanca.png"
+    "image_path": "images/especiales_ciboulette_mostaza_blanca.png",
+    "germination_days": "10-15",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Mejorana",
@@ -966,7 +1074,9 @@
     "stock": 40,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Iniciar en maceta para cuidar las plántulas iniciales y pasar a tierra a pleno sol cuando alcancen 8-10 cm.",
     "id": 55,
-    "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg"
+    "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg",
+    "germination_days": "10-15",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Mostaza",
@@ -983,7 +1093,9 @@
     "stock": 50,
     "observations": "🌱 Siembra directa a tierra recomendada o maceta de 100-200g. Germina en 3 días. Si se usa maceta inicial, pasar a tierra antes de los 15 días con cepellón entero.",
     "id": 56,
-    "image_path": "images/mostaza_blanca.jpg"
+    "image_path": "images/mostaza_blanca.jpg",
+    "germination_days": "3-5",
+    "germination_temp": "15-22°C"
   },
   {
     "name": "Lechuga romana verde",
@@ -1002,7 +1114,9 @@
     "stock": 80,
     "observations": "🪴 Ideal en maceta primero (100-200g) o directa a tierra. En maceta forma un cepellón perfecto en 25 días; trasplantar a tierra con 4-5 hojas al atardecer regando bien.",
     "id": 57,
-    "image_path": "images/lechuga_crespa.jpg"
+    "image_path": "images/lechuga_crespa.jpg",
+    "germination_days": "4-7",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Lechuga mantecosa",
@@ -1021,7 +1135,9 @@
     "stock": 80,
     "observations": "🪴 Ideal en maceta primero (100-200g) o directa a tierra. El almácigo en maceta permite seleccionar plantines vigorosos y trasplantar a tierra con 4-5 hojas verdaderas con cepellón intacto.",
     "id": 58,
-    "image_path": "images/lechuga_crespa.jpg"
+    "image_path": "images/lechuga_crespa.jpg",
+    "germination_days": "4-7",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Melón",
@@ -1037,7 +1153,9 @@
     "stock": 15,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy recomendado en maceta para sembrar a fines de invierno bajo techo y ganar un mes; trasplantar con cepellón intacto a pleno sol.",
     "id": 59,
-    "image_path": "images/melon.jpg"
+    "image_path": "images/melon.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "22-28°C"
   },
   {
     "name": "Repollo colorado",
@@ -1054,7 +1172,9 @@
     "stock": 30,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar un plantín firme en maceta durante 4-5 semanas; trasplantar a tierra enterrando hasta la base de las hojas.",
     "id": 60,
-    "image_path": "images/repollo_colorado.jpg"
+    "image_path": "images/repollo_colorado.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Lechuga morada",
@@ -1073,7 +1193,9 @@
     "stock": 80,
     "observations": "🪴 Ideal en maceta primero (100-200g) o directa a tierra. En macetita forma un cepellón compacto ideal para trasplantar a tierra a 25 cm de distancia con 4-5 hojas verdaderas.",
     "id": 61,
-    "image_path": "images/lechuga_morada.jpg"
+    "image_path": "images/lechuga_morada.jpg",
+    "germination_days": "4-7",
+    "germination_temp": "15-20°C"
   },
   {
     "name": "Repollo blanco",
@@ -1090,7 +1212,9 @@
     "stock": 30,
     "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Permite cuidar plantines contra orugas y babosas antes de llevar a tierra definitiva a 40 cm de distancia.",
     "id": 62,
-    "image_path": "images/repollos_blanco_colorado.jpg"
+    "image_path": "images/repollos_blanco_colorado.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "18-22°C"
   },
   {
     "name": "Sandía",
@@ -1106,7 +1230,9 @@
     "stock": 15,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Exige calor. En maceta de 150-200g bajo abrigo adelanta semanas; trasplantar con cepellón entero sin perturbar raíces.",
     "id": 63,
-    "image_path": "images/sandia.jpg"
+    "image_path": "images/sandia.jpg",
+    "germination_days": "6-10",
+    "germination_temp": "22-28°C"
   },
   {
     "name": "Zucchini",
@@ -1122,7 +1248,9 @@
     "stock": 5,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. En maceta de 150-200g germina en 5 días; trasplantar a tierra con 2 hojas verdaderas y cepellón intacto a pleno sol.",
     "id": 64,
-    "image_path": "images/zucchini.jpg"
+    "image_path": "images/zucchini.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "20-26°C"
   },
   {
     "name": "Zapallo anco",
@@ -1138,7 +1266,9 @@
     "stock": 5,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. En maceta inicial gana tiempo contra el frío primaveral; trasplantar con cepellón completo a pleno sol sin romper tierra.",
     "id": 65,
-    "image_path": "images/zucchini.jpg"
+    "image_path": "images/zucchini.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "20-28°C"
   },
   {
     "name": "Mix zapallos y calabacines",
@@ -1154,7 +1284,9 @@
     "stock": 30,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Germinar en maceta individual de 150-200g y trasplantar con todo el pan de tierra en hoyos con buen compost.",
     "id": 66,
-    "image_path": "images/zucchini.jpg"
+    "image_path": "images/zucchini.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "20-28°C"
   },
   {
     "name": "Zapallito de tronco",
@@ -1170,6 +1302,8 @@
     "stock": 15,
     "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy práctico en maceta inicial de 150-200g para tener plantines vigorosos listos para pasar a tierra con cepellón intacto.",
     "id": 67,
-    "image_path": "images/zucchini.jpg"
+    "image_path": "images/zucchini.jpg",
+    "germination_days": "5-8",
+    "germination_temp": "20-26°C"
   }
 ]

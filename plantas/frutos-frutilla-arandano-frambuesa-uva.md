@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Rosaceae/Ericaceae/Vitaceae
+* 🌱 **Germinación:** 20-30 días (~18-22°C)
 * 🕒 **Tiempo hasta la cosecha:** ~365 días
 * 📦 **Stock disponible:** 200 semillas / unidades
 * 📅 **Meses de siembra:** Mayo, Junio, Julio
-* ⚠️ **Método de siembra / Desplante:** Maceta o contenedor inicial
+* ⚠️ **Método de siembra / Maceta:** Maceta o contenedor inicial
 
 ---
 

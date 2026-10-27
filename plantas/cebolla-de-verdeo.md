@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Amaryllidaceae
+* 🌱 **Germinación:** 8-12 días (~15-22°C)
 * 🕒 **Tiempo hasta la cosecha:** ~90 días
 * 📦 **Stock disponible:** 40 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Mayo, Junio, Julio, Agosto, Septiembre, Octubre
-* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
+* ⚠️ **Método de siembra / Maceta:** Acepta maceta (100-200g) o directa
 
 ---
 

@@ -5,10 +5,11 @@
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** Poaceae
+* 🌱 **Germinación:** 5-8 días (~20-28°C)
 * 🕒 **Tiempo hasta la cosecha:** ~80 días
 * 📦 **Stock disponible:** 12 semillas / unidades
 * 📅 **Meses de siembra:** Octubre, Noviembre, Diciembre, Enero
-* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
+* ⚠️ **Método de siembra / Maceta:** Directa a tierra recomendada
 
 ---
 

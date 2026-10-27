@@ -32,10 +32,11 @@ def build_all():
 ### 📋 Ficha Técnica de Cultivo
 
 * 🌿 **Familia Botánica:** {s.get('family', 'Varias')}
+* 🌱 **Germinación:** {s.get('germination_days', '-')} días (~{s.get('germination_temp', '-')})
 * 🕒 **Tiempo hasta la cosecha:** ~{s.get('harvest_days', '-')} días
 * 📦 **Stock disponible:** {s.get('stock', '-')} semillas / unidades
 * 📅 **Meses de siembra:** {months_str}
-* ⚠️ **Método de siembra / Desplante:** {s.get('removal_type', '-')}
+* ⚠️ **Método de siembra / Maceta:** {s.get('removal_type', '-')}
 
 ---
 
@@ -59,10 +60,11 @@ def build_all():
       <h2>{s['name']} <span class="tag">{s.get('family', 'Huerta')}</span></h2>
       <img src="{s['image_path']}" alt="{s['name']}">
       <ul>
+        <li>🌱 <strong>Germinación:</strong> {s.get('germination_days', '-')} días (~{s.get('germination_temp', '-')})</li>
         <li>🕒 <strong>Tiempo a la cosecha:</strong> ~{s.get('harvest_days', '-')} días</li>
         <li>📦 <strong>Stock:</strong> {s.get('stock', '-')} semillas / unidades</li>
         <li>📅 <strong>Meses de siembra:</strong> {months_str}</li>
-        <li>⚠️ <strong>Siembra / Desplante:</strong> {s.get('removal_type', '-')}</li>
+        <li>⚠️ <strong>Siembra / Maceta:</strong> {s.get('removal_type', '-')}</li>
       </ul>
       <blockquote>📝 <strong>Tips de cultivo:</strong> {s.get('observations', '')}</blockquote>
     </div>"""
