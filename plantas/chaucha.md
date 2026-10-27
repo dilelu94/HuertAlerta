@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~70 días
 * 📦 **Stock disponible:** 12 semillas / unidades
 * 📅 **Meses de siembra:** Octubre, Noviembre, Diciembre, Enero
-* ⚠️ **Método de siembra / Desplante:** Desplante por cosecha
+* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
 
 ---
 
 ### 📝 Observaciones y Tips
-> Siembra directa cuando ya no hay riesgo de heladas.
+> 🌱 Siembra directa a tierra recomendada. Semilla grande que sufre el quiebre de raíces. Si se adelanta en maceta de 150-200g para evitar heladas, pasar a tierra apenas tenga el primer par de hojas sin tocar raíz.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

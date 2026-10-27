@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~80 días
 * 📦 **Stock disponible:** 50 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Mayo, Junio, Julio, Agosto
-* ⚠️ **Método de siembra / Desplante:** Desplante por cosecha
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Ideal para ensaladas de invierno; soporta bien el frío.
+> 🪴 Acepta maceta primero (100-200g) o directa a tierra. Desarrollar plantín con 4-5 hojas en maceta y trasplantar con cepellón entero a 30 cm en tierra. Ideal ensaladas de invierno.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

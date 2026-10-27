@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~100 días
 * 📦 **Stock disponible:** 30 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Mayo
-* ⚠️ **Método de siembra / Desplante:** Desplante por cosecha
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Controlar las orugas de la col frecuentemente.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Permite cuidar el plantín de orugas y caracoles; trasplantar a tierra con 4-5 hojas verdaderas con cepellón firme.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

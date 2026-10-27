@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~70 días
 * 📦 **Stock disponible:** 20 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Febrero, Marzo, Abril
-* ⚠️ **Método de siembra / Desplante:** Directa (remojar semillas 24h)
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Más decorativo y textura rizada.
+> 🪴 Acepta maceta primero (100-200g) o directa a tierra. Igual que el liso: sembrar en grupitos en macetita de 100-200g y trasplantar el pan de tierra completo sin desmoronar para cuidar su raíz.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

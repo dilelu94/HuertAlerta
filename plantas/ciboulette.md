@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 15 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre, Febrero, Marzo, Abril
-* ⚠️ **Método de siembra / Desplante:** Directa o almácigo
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Cosecha cortando a nivel del suelo. Perenne.
+> 🪴 Acepta maceta primero (100-200g) o directa a tierra. Sembrar en matas de 6-8 semillas por maceta y trasplantar el manojo entero con cepellón; enraíza con gran facilidad.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

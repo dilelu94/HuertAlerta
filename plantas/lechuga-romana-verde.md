@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 80 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Mayo, Agosto, Septiembre, Octubre
-* ⚠️ **Método de siembra / Desplante:** Almácigo o directa
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Variedad erecta y crujiente. Tolera mejor el calor que otras lechugas. Cosechar hoja por hoja desde el exterior para extender la cosecha varias semanas.
+> 🪴 Ideal en maceta primero (100-200g) o directa a tierra. En maceta forma un cepellón perfecto en 25 días; trasplantar a tierra con 4-5 hojas al atardecer regando bien.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

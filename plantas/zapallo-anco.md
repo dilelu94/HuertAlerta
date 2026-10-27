@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~120 días
 * 📦 **Stock disponible:** 5 semillas / unidades
 * 📅 **Meses de siembra:** Septiembre, Octubre, Noviembre, Diciembre
-* ⚠️ **Método de siembra / Desplante:** Directa
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (150-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Guía rastrera de gran vigor. Dejar secar en la planta hasta que el pedúnculo esté leñoso y la cáscara dura; cura excelente para meses de almacenamiento.
+> 🪴 Acepta maceta primero (150-200g) o directa a tierra. En maceta inicial gana tiempo contra el frío primaveral; trasplantar con cepellón completo a pleno sol sin romper tierra.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

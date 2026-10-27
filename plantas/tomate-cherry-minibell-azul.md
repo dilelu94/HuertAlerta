@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~80 días
 * 📦 **Stock disponible:** 1 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Requiere sol directo para desarrollar el tono azul/violáceo.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar plantín fuerte con buen sol; pasar a tierra fértil o maceta grande tras las heladas.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

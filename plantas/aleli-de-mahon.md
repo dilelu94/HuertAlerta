@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~90 días
 * 📦 **Stock disponible:** 1 semillas / unidades
 * 📅 **Meses de siembra:** Marzo, Abril, Mayo, Agosto, Septiembre, Octubre
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Flor aromática de colores intensos.
+> 🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta sembrar de a 3-4 semillas y llevar a tierra en pequeños manojos con cepellón intacto.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

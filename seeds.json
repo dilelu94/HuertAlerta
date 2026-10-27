@@ -3,7 +3,7 @@
     "name": "Rúcula",
     "family": "Brassicaceae",
     "harvest_days": 40,
-    "removal_type": "Continuo o al florecer",
+    "removal_type": "Directa a tierra recomendada",
     "planting_months": [
       2,
       3,
@@ -16,7 +16,7 @@
       10
     ],
     "stock": 2000,
-    "observations": "Gran cantidad disponible; ideal para siembras densas.",
+    "observations": "🌱 Siembra directa recomendada a tierra para siembras densas o líneas continuas. Si se usa maceta, sembrar grupitos y pasar el cepellón entero sin separar. Cosecha continua de hojas.",
     "image_path": "images/rúcula.png",
     "id": 1
   },
@@ -24,7 +24,7 @@
     "name": "Espinaca",
     "family": "Amaranthaceae",
     "harvest_days": 50,
-    "removal_type": "Continuo o al florecer",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "planting_months": [
       3,
       4,
@@ -34,7 +34,7 @@
       8
     ],
     "stock": 50,
-    "observations": "Prefiere el frío; sembrar en otoño para mejores resultados.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Sembrar 2-3 semillas por maceta y trasplantar con cepellón entero al tener 4 hojas verdaderas. Prefiere el frío de otoño-invierno.",
     "image_path": "images/espinaca.jpg",
     "id": 2
   },
@@ -42,7 +42,7 @@
     "name": "Acelga",
     "family": "Amaranthaceae",
     "harvest_days": 70,
-    "removal_type": "Continuo (Corte de hojas)",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "planting_months": [
       1,
       2,
@@ -58,7 +58,7 @@
       12
     ],
     "stock": 30,
-    "observations": "Cosechar las hojas externas para que siga produciendo.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Tolera muy bien el trasplante si no se desmorona el pan de tierra. Cosechar hojas externas para producción continua.",
     "image_path": "images/acelga.jpg",
     "id": 3
   },
@@ -66,7 +66,7 @@
     "name": "Achicoria Radicheta",
     "family": "Asteraceae",
     "harvest_days": 45,
-    "removal_type": "Continuo",
+    "removal_type": "Directa a tierra recomendada",
     "planting_months": [
       1,
       2,
@@ -82,7 +82,7 @@
       12
     ],
     "stock": 100,
-    "observations": "Muy rústica; rebrota con fuerza después de cada corte.",
+    "observations": "🌱 Siembra directa recomendada a tierra (al voleo o líneas densas). Si se inicia en maceta, pasar la mata entera sin separar raíces. Muy rústica, rebrota tras cada corte.",
     "image_path": "images/achicoria_radicheta.jpg",
     "id": 4
   },
@@ -90,7 +90,7 @@
     "name": "Escarola",
     "family": "Asteraceae",
     "harvest_days": 80,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "planting_months": [
       2,
       3,
@@ -101,7 +101,7 @@
       8
     ],
     "stock": 50,
-    "observations": "Ideal para ensaladas de invierno; soporta bien el frío.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Desarrollar plantín con 4-5 hojas en maceta y trasplantar con cepellón entero a 30 cm en tierra. Ideal ensaladas de invierno.",
     "image_path": "images/achicoria_radicheta.jpg",
     "id": 5
   },
@@ -109,7 +109,7 @@
     "name": "Apio",
     "family": "Apiaceae",
     "harvest_days": 130,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "planting_months": [
       1,
       2,
@@ -120,7 +120,7 @@
       10
     ],
     "stock": 50,
-    "observations": "Requiere suelo muy húmedo y rico en nutrientes.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas diminutas de germinación lenta (15-20 días); criar en maceta y trasplantar a tierra con cepellón firme. Requiere tierra húmeda y rica.",
     "image_path": "images/apio.jpg",
     "id": 6
   },
@@ -128,7 +128,7 @@
     "name": "Arveja",
     "family": "Fabaceae",
     "harvest_days": 120,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Directa a tierra recomendada",
     "planting_months": [
       4,
       5,
@@ -137,7 +137,7 @@
       8
     ],
     "stock": 8,
-    "observations": "Plantar con tutores para que trepen.",
+    "observations": "🌱 Siembra directa a tierra recomendada. Las leguminosas tienen raíces sensibles; si se usa maceta de 150-200g, trasplantar a las 2 semanas con cepellón intacto sin romper raíz. Plantar con tutores para trepar.",
     "image_path": "images/arveja.jpg",
     "id": 7
   },
@@ -145,7 +145,7 @@
     "name": "Brócoli",
     "family": "Brassicaceae",
     "harvest_days": 100,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "planting_months": [
       2,
       3,
@@ -153,7 +153,7 @@
       5
     ],
     "stock": 30,
-    "observations": "Controlar las orugas de la col frecuentemente.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Permite cuidar el plantín de orugas y caracoles; trasplantar a tierra con 4-5 hojas verdaderas con cepellón firme.",
     "image_path": "images/brócoli.jpg",
     "id": 8
   },
@@ -161,7 +161,7 @@
     "name": "Coliflor",
     "family": "Brassicaceae",
     "harvest_days": 110,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "planting_months": [
       2,
       3,
@@ -169,7 +169,7 @@
       5
     ],
     "stock": 30,
-    "observations": "Tapar la pella con sus propias hojas para mantenerla blanca.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar plántula fuerte en maceta antes de llevar a tierra definitiva. Tapar la pella con sus propias hojas para mantenerla blanca.",
     "image_path": "images/coliflor.jpg",
     "id": 9
   },
@@ -177,7 +177,7 @@
     "name": "Cebolla de Verdeo",
     "family": "Amaryllidaceae",
     "harvest_days": 90,
-    "removal_type": "Continuo o desplante",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "planting_months": [
       2,
       3,
@@ -190,7 +190,7 @@
       10
     ],
     "stock": 40,
-    "observations": "Se puede usar el bulbo y la hoja.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En macetita sembrar de a 4-6 semillas juntas y trasplantar el grupito entero con cepellón a tierra.",
     "image_path": "images/cebolla_de_verdeo.jpg",
     "id": 10
   },
@@ -198,7 +198,7 @@
     "name": "Cebolla Morada / Valenciana",
     "family": "Amaryllidaceae",
     "harvest_days": 180,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "planting_months": [
       2,
       3,
@@ -206,7 +206,7 @@
       5
     ],
     "stock": 80,
-    "observations": "Cosechar cuando el cuello de la planta se dobla solo.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa. Conviene hacer almácigo o macetita y trasplantar a tierra cuando el tallo tenga el grosor de un lápiz. Cosechar al doblarse el cuello.",
     "image_path": "images/cebolla_morada.png",
     "id": 11
   },
@@ -214,7 +214,7 @@
     "name": "Chaucha",
     "family": "Fabaceae",
     "harvest_days": 70,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Directa a tierra recomendada",
     "planting_months": [
       10,
       11,
@@ -222,7 +222,7 @@
       1
     ],
     "stock": 12,
-    "observations": "Siembra directa cuando ya no hay riesgo de heladas.",
+    "observations": "🌱 Siembra directa a tierra recomendada. Semilla grande que sufre el quiebre de raíces. Si se adelanta en maceta de 150-200g para evitar heladas, pasar a tierra apenas tenga el primer par de hojas sin tocar raíz.",
     "image_path": "images/chaucha.jpg",
     "id": 12
   },
@@ -230,7 +230,7 @@
     "name": "Hinojo",
     "family": "Apiaceae",
     "harvest_days": 110,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Directa a tierra recomendada",
     "planting_months": [
       2,
       3,
@@ -239,7 +239,7 @@
       9
     ],
     "stock": 50,
-    "observations": "Evitar plantar cerca de tomates o legumbres.",
+    "observations": "🌱 Siembra directa a tierra recomendada. Raíz pivotante sensible; si se inicia en maceta de 200g, trasplantar rápido antes de que la raíz toque el fondo y sin desarmar el pan de tierra.",
     "image_path": "images/hinojo.jpg",
     "id": 13
   },
@@ -247,7 +247,7 @@
     "name": "Maíz Dulce",
     "family": "Poaceae",
     "harvest_days": 80,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Directa a tierra recomendada",
     "planting_months": [
       10,
       11,
@@ -255,7 +255,7 @@
       1
     ],
     "stock": 12,
-    "observations": "Plantar en bloques para asegurar una buena polinización.",
+    "observations": "🌱 Siembra directa a tierra recomendada. Sembrar en bloques en tierra para polinización por viento. Si se inicia en maceta, trasplantar antes de los 15 días con todo el cepellón.",
     "image_path": "images/maíz_dulce.jpg",
     "id": 14
   },
@@ -263,14 +263,14 @@
     "name": "Melón / Sandía (Crimson Sweet)",
     "family": "Cucurbitaceae",
     "harvest_days": 100,
-    "removal_type": "Desplante por temporada",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "planting_months": [
       10,
       11,
       12
     ],
     "stock": 10,
-    "observations": "Requieren mucho espacio para sus guías y sol pleno.",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Excelente en macetita bajo techo para ganar 3 semanas en primavera; trasplantar con cepellón entero cuando haya calor y sol pleno.",
     "image_path": "images/sandia.jpg",
     "id": 15
   },
@@ -278,14 +278,14 @@
     "name": "Pepino",
     "family": "Cucurbitaceae",
     "harvest_days": 60,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "planting_months": [
       10,
       11,
       12
     ],
     "stock": 15,
-    "observations": "Se puede cultivar en forma rastrera o trepadora.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta adelanta la cosecha; trasplantar muy suavemente con cepellón intacto porque sus raíces son tiernas y sensibles.",
     "image_path": "images/pepino.jpg",
     "id": 16
   },
@@ -293,7 +293,7 @@
     "name": "Puerro",
     "family": "Amaryllidaceae",
     "harvest_days": 120,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "planting_months": [
       2,
       3,
@@ -304,7 +304,7 @@
       10
     ],
     "stock": 30,
-    "observations": "Aporcar (cubrir con tierra) la base para blanquear el tallo.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo profundo. Sembrar varios juntos, trasplantar a tierra en zanja cuando tengan grosor de fideo/lápiz y aporcar la base para blanquear.",
     "image_path": "images/puerro.jpg",
     "id": 17
   },
@@ -312,7 +312,7 @@
     "name": "Rabanito",
     "family": "Brassicaceae",
     "harvest_days": 30,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Solo directa a tierra (NO trasplantar)",
     "planting_months": [
       1,
       2,
@@ -328,7 +328,7 @@
       12
     ],
     "stock": 40,
-    "observations": "La hortaliza más rápida; sembrar poco pero seguido.",
+    "observations": "🌱 Solo directa a tierra (NO tolera maceta previa para trasplante). El rabanito engrosa su raíz desde el día 10; si se trasplanta se quiebra o deforma. Sembrar directo en surco.",
     "image_path": "images/rabanito.jpg",
     "id": 18
   },
@@ -336,7 +336,7 @@
     "name": "Remolacha",
     "family": "Amaranthaceae",
     "harvest_days": 90,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "planting_months": [
       1,
       2,
@@ -352,7 +352,7 @@
       12
     ],
     "stock": 20,
-    "observations": "Las hojas jóvenes también son comestibles en ensalada.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta trasplantar temprano (con 3 hojas) y con cepellón entero sin perturbar raíz para que engrose redonda.",
     "image_path": "images/remolacha.jpg",
     "id": 19
   },
@@ -360,7 +360,7 @@
     "name": "Repollos (Blanco / Colorado)",
     "family": "Brassicaceae",
     "harvest_days": 110,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "planting_months": [
       2,
       3,
@@ -368,7 +368,7 @@
       5
     ],
     "stock": 60,
-    "observations": "Necesita un suelo firme y buen aporte de nitrógeno.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Facilita proteger el plantín las primeras semanas; trasplantar a tierra firme con buen abono a 40 cm de distancia.",
     "image_path": "images/repollos_blanco_colorado.jpg",
     "id": 20
   },
@@ -376,7 +376,7 @@
     "name": "Zanahoria",
     "family": "Apiaceae",
     "harvest_days": 120,
-    "removal_type": "Desplante por cosecha",
+    "removal_type": "Solo directa a tierra (NO trasplantar)",
     "planting_months": [
       1,
       2,
@@ -392,7 +392,7 @@
       12
     ],
     "stock": 100,
-    "observations": "Mantener la humedad constante durante la germinación.",
+    "observations": "🌱 Solo directa a tierra (NO tolera maceta previa para trasplante). Su raíz pivotante se deforma o bifurca si se trasplanta. Sembrar directo superficial en tierra suelta y húmeda.",
     "image_path": "images/zanahoria.jpg",
     "id": 21
   },
@@ -400,7 +400,7 @@
     "name": "Zapallos (Anco / Plomo / Zucchini / Mix)",
     "family": "Cucurbitaceae",
     "harvest_days": 100,
-    "removal_type": "Desplante por temporada",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "planting_months": [
       10,
       11,
@@ -408,7 +408,7 @@
       1
     ],
     "stock": 13,
-    "observations": "Incluye mix de zapallos (30 semillas extra).",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy útil en maceta para adelantar siembras de primavera; trasplantar a tierra con cepellón intacto a pleno sol.",
     "image_path": "images/zapallos_anco_plomo_zucchini_mix.jpg",
     "id": 22
   },
@@ -416,14 +416,14 @@
     "name": "Frutos (Frutilla / Arándano / Frambuesa / Uva)",
     "family": "Rosaceae/Ericaceae/Vitaceae",
     "harvest_days": 365,
-    "removal_type": "Perenne",
+    "removal_type": "Maceta o contenedor inicial",
     "planting_months": [
       5,
       6,
       7
     ],
     "stock": 200,
-    "observations": "Plantas perennes (stock de seguridad 50 c/u).",
+    "observations": "🪴 Maceta inicial profunda o contenedor primero. Mantener en maceta hasta formar buen sistema radicular leñoso antes de llevar a tierra definitiva.",
     "image_path": "images/frutos_rojos_vid_frutilla_arándano_frambuesa_uva.jpg",
     "id": 23
   },
@@ -431,7 +431,7 @@
     "name": "Arvejilla (Flor)",
     "family": "Fabaceae",
     "harvest_days": 100,
-    "removal_type": "Al florecer",
+    "removal_type": "Directa a tierra recomendada",
     "planting_months": [
       3,
       4,
@@ -439,7 +439,7 @@
       6
     ],
     "stock": 40,
-    "observations": "Trepadora de invierno muy perfumada y decorativa.",
+    "observations": "🌱 Directa a tierra recomendada o maceta de 150-200g. Trepadora perfumada; si se usa maceta inicial, pasar a tierra antes de que enrede sus zarcillos sin tocar raíz.",
     "image_path": "images/arvejilla.png",
     "id": 24
   },
@@ -454,9 +454,9 @@
       9
     ],
     "harvest_days": 65,
-    "removal_type": "Siembra directa superficial (semilla muy fina) o almácigo",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 11,
-    "observations": "Se aprovechan hojas (como espinaca) y pequeños frutos rojos. Requiere clima fresco, se espiga con el calor intenso del verano.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Trasplantar con cepellón intacto cuando tenga 4 hojas. Requiere clima fresco, se espiga con calor intenso.",
     "id": 25,
     "image_path": "images/espinaca.jpg"
   },
@@ -472,9 +472,9 @@
       8
     ],
     "harvest_days": 105,
-    "removal_type": "Siembra directa (a 3-5 cm de profundidad)",
+    "removal_type": "Directa a tierra recomendada",
     "stock": 12,
-    "observations": "Tolera muy bien el frío y aporta nitrógeno a la tierra. Dejar 15-20 cm de separación entre plantas.",
+    "observations": "🌱 Siembra directa a tierra recomendada. Semilla grande que desarrolla raíz profunda rápidamente. Si se usa maceta, pasar a tierra a los 10 días con cepellón entero. Tolera frío.",
     "id": 26,
     "image_path": "images/habas.jpg"
   },
@@ -488,9 +488,9 @@
       11
     ],
     "harvest_days": 80,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Variedad oscura, muy dulce.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Sembrar a cubierto en primavera; repicar o trasplantar a tierra con 5-6 hojas enterrando parte del tallo para generar raíces extra.",
     "id": 27,
     "image_path": "images/tomate.jpg"
   },
@@ -504,9 +504,9 @@
       11
     ],
     "harvest_days": 80,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Requiere sol directo para desarrollar el tono azul/violáceo.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar plantín fuerte con buen sol; pasar a tierra fértil o maceta grande tras las heladas.",
     "id": 28,
     "image_path": "images/tomate.jpg"
   },
@@ -520,9 +520,9 @@
       11
     ],
     "harvest_days": 75,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Muy productivo.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Iniciar en maceta individual y llevar a tierra con cepellón bien enraizado y tutor preparado.",
     "id": 29,
     "image_path": "images/tomate.jpg"
   },
@@ -536,9 +536,9 @@
       11
     ],
     "harvest_days": 80,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Sabor muy dulce y forma alargada.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Germinar en maceta protegida del frío y trasplantar a tierra a pleno sol cuando pasen los fríos.",
     "id": 30,
     "image_path": "images/tomate.jpg"
   },
@@ -552,9 +552,9 @@
       11
     ],
     "harvest_days": 80,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Color vibrante y pulpa firme.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar en maceta de 100-200g y trasplantar a tierra enterrando hasta las primeras hojas para mayor anclaje.",
     "id": 31,
     "image_path": "images/tomate.jpg"
   },
@@ -568,9 +568,9 @@
       11
     ],
     "harvest_days": 90,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Ideal para ensaladas. Requiere buen tutorado.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Indispensable inicio en macetita para llegar a primavera con planta robusta lista para tutorar en tierra.",
     "id": 32,
     "image_path": "images/tomate.jpg"
   },
@@ -584,9 +584,9 @@
       11
     ],
     "harvest_days": 90,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Excelente para salsas y conservas. Determinada (no requiere desbrote estricto).",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Iniciar en maceta individual; trasplantar a tierra cuando el tallo esté firme y leñoso.",
     "id": 33,
     "image_path": "images/tomate.jpg"
   },
@@ -600,9 +600,9 @@
       11
     ],
     "harvest_days": 90,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Variedades antiguas con gran sabor y diferentes colores/formas.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Cuidar plántulas en macetita bajo abrigo antes de trasplantar a tierra con compost maduro.",
     "id": 34,
     "image_path": "images/tomate.jpg"
   },
@@ -616,9 +616,9 @@
       11
     ],
     "harvest_days": 100,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Pimiento dulce clásico, grueso y carnoso.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Exige calor (22-28°C) para brotar. Mantener en maceta hasta tener 6 hojas y pasar a tierra con calor establecido.",
     "id": 35,
     "image_path": "images/morron_rojo.png"
   },
@@ -632,9 +632,9 @@
       11
     ],
     "harvest_days": 100,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Variedades picantes variadas. Manejar semillas con cuidado.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas lentas en brotar. Criar en maceta protegida y pasar a tierra con cepellón intacto al inicio del verano.",
     "id": 36,
     "image_path": "images/morron_rojo.png"
   },
@@ -648,9 +648,9 @@
       11
     ],
     "harvest_days": 110,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 1,
-    "observations": "Frutos grandes y oscuros. Sensible a heladas.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Muy friolenta al inicio; mantener en maceta de 150-200g con sol y trasplantar a tierra sin romper cepellón.",
     "id": 37,
     "image_path": "images/berenjena.jpg"
   },
@@ -666,9 +666,9 @@
       9
     ],
     "harvest_days": 80,
-    "removal_type": "Almácigo o directa",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 1,
-    "observations": "Soporta bien el frío. Atar las hojas unos días antes de cosechar para blanquear el centro y reducir amargor.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta armar plantines con 4 hojas y trasplantar a tierra a 25-30 cm con cepellón entero. Soporta bien el frío.",
     "id": 38,
     "image_path": "images/achicoria_radicheta.jpg"
   },
@@ -682,9 +682,9 @@
       11
     ],
     "harvest_days": 60,
-    "removal_type": "Almácigo",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 1,
-    "observations": "Excelente flor para la huerta, repele nemátodos y atrae polinizadores.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En macetita germina en 4-6 días y es facilísima de trasplantar con cepellón a los bordes de la huerta contra plagas.",
     "id": 39,
     "image_path": "images/copete.jpg"
   },
@@ -700,9 +700,9 @@
       10
     ],
     "harvest_days": 90,
-    "removal_type": "Almácigo",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 1,
-    "observations": "Flor aromática de colores intensos.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. En maceta sembrar de a 3-4 semillas y llevar a tierra en pequeños manojos con cepellón intacto.",
     "id": 40,
     "image_path": "images/aleli.jpg"
   },
@@ -718,9 +718,9 @@
       10
     ],
     "harvest_days": 60,
-    "removal_type": "Directa o almácigo",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 1,
-    "observations": "Flor comestible y medicinal. Atrae polinizadores y repele pulgones.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Germina con gran facilidad; trasplantar a tierra con 4 hojas verdaderas y cepellón firme. Repele pulgones.",
     "id": 41,
     "image_path": "images/calendula.jpg"
   },
@@ -737,9 +737,9 @@
       4
     ],
     "harvest_days": 90,
-    "removal_type": "Almácigo o división",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 40,
-    "observations": "Perenne. Muy rústico y fácil de cultivar.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas diminutas; criar en maceta protegida hasta formar plantita leñosa antes de plantar en tierra. Perenne y rústica.",
     "id": 42,
     "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg"
   },
@@ -753,9 +753,9 @@
       11
     ],
     "harvest_days": 60,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 30,
-    "observations": "Sensible a heladas. Pizcar flores para alargar ciclo.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Muy sensible a heladas. Iniciar en maceta con calor y pasar a tierra junto a tomates sin romper cepellón.",
     "id": 43,
     "image_path": "images/albahacas_genovesa_morada.jpg"
   },
@@ -769,9 +769,9 @@
       11
     ],
     "harvest_days": 60,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 20,
-    "observations": "Aromática y muy decorativa. Sensible al frío.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Exige calor. Trasplantar con cepellón entero cuando la planta mida 10-12 cm a pleno sol.",
     "id": 44,
     "image_path": "images/albahacas_genovesa_morada.jpg"
   },
@@ -787,9 +787,9 @@
       4
     ],
     "harvest_days": 90,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 50,
-    "observations": "Perenne. Requiere buen drenaje, no tolera encharcamiento.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Crecimiento inicial lento; desarrollar en maceta hasta formar ramitas leñosas antes de pasar a tierra bien drenada.",
     "id": 45,
     "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg"
   },
@@ -805,9 +805,9 @@
       5
     ],
     "harvest_days": 40,
-    "removal_type": "Directa",
+    "removal_type": "Directa a tierra recomendada",
     "stock": 20,
-    "observations": "Tiende a espigar rápido con calor. Sembrar escalonado.",
+    "observations": "🌱 Siembra directa a tierra recomendada. Raíz pivotante que si se estresa induce floración prematura. Si se usa maceta de 100-200g, sembrar 3-5 semillas juntas y pasar a tierra con cepellón entero a las 2 semanas.",
     "id": 46,
     "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg"
   },
@@ -823,9 +823,9 @@
       4
     ],
     "harvest_days": 70,
-    "removal_type": "Directa (remojar semillas 24h)",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 30,
-    "observations": "Cosecha continua de hojas externas.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. ¡Es fácil de trasplantar si no se tocan raíces! Sembrar 3 a 5 semillas por macetita y trasplantar TODO el cepellón entero a tierra con 3-4 hojas verdaderas.",
     "id": 47,
     "image_path": "images/aromáticas_perejil_liso_rizado.jpg"
   },
@@ -841,9 +841,9 @@
       4
     ],
     "harvest_days": 70,
-    "removal_type": "Directa (remojar semillas 24h)",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 20,
-    "observations": "Más decorativo y textura rizada.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Igual que el liso: sembrar en grupitos en macetita de 100-200g y trasplantar el pan de tierra completo sin desmoronar para cuidar su raíz.",
     "id": 48,
     "image_path": "images/aromáticas_perejil_liso_rizado.jpg"
   },
@@ -859,9 +859,9 @@
       4
     ],
     "harvest_days": 80,
-    "removal_type": "Almácigo",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 30,
-    "observations": "Perenne. Crece rápido y tiene un rico aroma a limón.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Desarrolla muy bien en maceta inicial y tolera excelente el trasplante a tierra una vez establecida. Aroma a limón.",
     "id": 49,
     "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg"
   },
@@ -874,9 +874,9 @@
       10
     ],
     "harvest_days": 120,
-    "removal_type": "Directa",
+    "removal_type": "Directa a tierra recomendada",
     "stock": 15,
-    "observations": "Semillas aromáticas usadas en repostería.",
+    "observations": "🌱 Directa a tierra recomendada o maceta con cepellón intacto. Pertenece a las apiáceas con raíz delicada; si se inicia en maceta, pasar a tierra rápido sin desmoronar la tierra.",
     "id": 50,
     "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg"
   },
@@ -891,9 +891,9 @@
       4
     ],
     "harvest_days": 90,
-    "removal_type": "Directa",
+    "removal_type": "Directa a tierra recomendada",
     "stock": 15,
-    "observations": "Leguminosa, aporta nitrógeno al suelo. Hojas y semillas comestibles.",
+    "observations": "🌱 Siembra directa a tierra recomendada. Germina con gran rapidez y no requiere almácigo. Aporta nitrógeno al suelo. Hojas y semillas comestibles.",
     "id": 51,
     "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg"
   },
@@ -908,9 +908,9 @@
       9
     ],
     "harvest_days": 70,
-    "removal_type": "Directa o almácigo superficial",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 50,
-    "observations": "Flores medicinales. Fácil resiembra.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Semilla pequeña; se puede criar en maceta y trasplantar en mata a tierra fértil. Flores medicinales.",
     "id": 52,
     "image_path": "images/medicinales_melisa_manzanilla_fenogreco.jpg"
   },
@@ -925,9 +925,9 @@
       4
     ],
     "harvest_days": 60,
-    "removal_type": "Directa",
+    "removal_type": "Solo directa a tierra (NO trasplantar)",
     "stock": 20,
-    "observations": "Atrae polinizadores. No trasplantar, raíz pivotante.",
+    "observations": "🌱 Solo directa a tierra (NO tolera trasplante a raíz desnuda). Raíz pivotante quebradiza; trasplantarlo suele provocar espigado inmediato o marchitez. Sembrar directo en tierra.",
     "id": 53,
     "image_path": "images/aromáticas_cilantro_eneldo_anís_verde.jpg"
   },
@@ -944,9 +944,9 @@
       4
     ],
     "harvest_days": 60,
-    "removal_type": "Directa o almácigo",
+    "removal_type": "Acepta maceta (100-200g) o directa",
     "stock": 15,
-    "observations": "Cosecha cortando a nivel del suelo. Perenne.",
+    "observations": "🪴 Acepta maceta primero (100-200g) o directa a tierra. Sembrar en matas de 6-8 semillas por maceta y trasplantar el manojo entero con cepellón; enraíza con gran facilidad.",
     "id": 54,
     "image_path": "images/especiales_ciboulette_mostaza_blanca.png"
   },
@@ -962,9 +962,9 @@
       4
     ],
     "harvest_days": 80,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 40,
-    "observations": "Perenne. Aroma suave y dulce, similar al orégano.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Iniciar en maceta para cuidar las plántulas iniciales y pasar a tierra a pleno sol cuando alcancen 8-10 cm.",
     "id": 55,
     "image_path": "images/aromáticas_orégano_tomillo_mejorana.jpg"
   },
@@ -979,9 +979,9 @@
       9
     ],
     "harvest_days": 40,
-    "removal_type": "Directa",
+    "removal_type": "Directa a tierra recomendada",
     "stock": 50,
-    "observations": "Hojas picantes para ensalada y semillas para condimento.",
+    "observations": "🌱 Siembra directa a tierra recomendada o maceta de 100-200g. Germina en 3 días. Si se usa maceta inicial, pasar a tierra antes de los 15 días con cepellón entero.",
     "id": 56,
     "image_path": "images/mostaza_blanca.jpg"
   },
@@ -998,9 +998,9 @@
       10
     ],
     "harvest_days": 60,
-    "removal_type": "Almácigo o directa",
+    "removal_type": "Ideal en maceta (100-200g) o directa",
     "stock": 80,
-    "observations": "Variedad erecta y crujiente. Tolera mejor el calor que otras lechugas. Cosechar hoja por hoja desde el exterior para extender la cosecha varias semanas.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o directa a tierra. En maceta forma un cepellón perfecto en 25 días; trasplantar a tierra con 4-5 hojas al atardecer regando bien.",
     "id": 57,
     "image_path": "images/lechuga_crespa.jpg"
   },
@@ -1017,9 +1017,9 @@
       10
     ],
     "harvest_days": 60,
-    "removal_type": "Almácigo o directa",
+    "removal_type": "Ideal en maceta (100-200g) o directa",
     "stock": 80,
-    "observations": "Hojas suaves y mantecosas que forman cogollo tierno. Requiere riego constante y suelo fresco; cosechar temprano por la mañana para conservar máxima turgencia.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o directa a tierra. El almácigo en maceta permite seleccionar plantines vigorosos y trasplantar a tierra con 4-5 hojas verdaderas con cepellón intacto.",
     "id": 58,
     "image_path": "images/lechuga_crespa.jpg"
   },
@@ -1033,9 +1033,9 @@
       12
     ],
     "harvest_days": 100,
-    "removal_type": "Directa (a golpes)",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "stock": 15,
-    "observations": "Planta rastrera que adora el pleno sol. Reducir el riego en las últimas semanas de maduración para concentrar los azúcares y evitar que el fruto se raje.",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy recomendado en maceta para sembrar a fines de invierno bajo techo y ganar un mes; trasplantar con cepellón intacto a pleno sol.",
     "id": 59,
     "image_path": "images/melon.jpg"
   },
@@ -1050,9 +1050,9 @@
       9
     ],
     "harvest_days": 100,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 30,
-    "observations": "Cabeza densa morada rica en antioxidantes. Mantener la humedad pareja para evitar que la cabeza se parta; ideal cosechar cuando se sienta firme al tacto.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar un plantín firme en maceta durante 4-5 semanas; trasplantar a tierra enterrando hasta la base de las hojas.",
     "id": 60,
     "image_path": "images/repollo_colorado.jpg"
   },
@@ -1069,9 +1069,9 @@
       10
     ],
     "harvest_days": 60,
-    "removal_type": "Almácigo o directa",
+    "removal_type": "Ideal en maceta (100-200g) o directa",
     "stock": 80,
-    "observations": "Hojas onduladas con pigmentación rojiza/morada. Muy rica en antocianinas; cosechar hojas exteriores o la planta entera a los 60 días.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o directa a tierra. En macetita forma un cepellón compacto ideal para trasplantar a tierra a 25 cm de distancia con 4-5 hojas verdaderas.",
     "id": 61,
     "image_path": "images/lechuga_morada.jpg"
   },
@@ -1086,9 +1086,9 @@
       9
     ],
     "harvest_days": 100,
-    "removal_type": "Almácigo",
+    "removal_type": "Ideal en maceta (100-200g) / almácigo",
     "stock": 30,
-    "observations": "Forma cabezas compactas y pesadas. Requiere tierra bien abonada y rica en nitrógeno; proteger de la oruga de la col con aromáticas compañeras.",
+    "observations": "🪴 Ideal en maceta primero (100-200g) o almácigo. Permite cuidar plantines contra orugas y babosas antes de llevar a tierra definitiva a 40 cm de distancia.",
     "id": 62,
     "image_path": "images/repollos_blanco_colorado.jpg"
   },
@@ -1102,9 +1102,9 @@
       12
     ],
     "harvest_days": 100,
-    "removal_type": "Directa",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "stock": 15,
-    "observations": "Exige espacio para expandirse (2 m² por planta) y calor constante. La señal de madurez es cuando el zarcillo más cercano al fruto se seca por completo.",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Exige calor. En maceta de 150-200g bajo abrigo adelanta semanas; trasplantar con cepellón entero sin perturbar raíces.",
     "id": 63,
     "image_path": "images/sandia.jpg"
   },
@@ -1118,9 +1118,9 @@
       12
     ],
     "harvest_days": 60,
-    "removal_type": "Directa",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "stock": 5,
-    "observations": "Crecimiento arbustivo muy productivo. Cosechar los calabacines tiernos (15-20 cm) cada 2 o 3 días para estimular la floración continua.",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. En maceta de 150-200g germina en 5 días; trasplantar a tierra con 2 hojas verdaderas y cepellón intacto a pleno sol.",
     "id": 64,
     "image_path": "images/zucchini.jpg"
   },
@@ -1134,9 +1134,9 @@
       12
     ],
     "harvest_days": 120,
-    "removal_type": "Directa",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "stock": 5,
-    "observations": "Guía rastrera de gran vigor. Dejar secar en la planta hasta que el pedúnculo esté leñoso y la cáscara dura; cura excelente para meses de almacenamiento.",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. En maceta inicial gana tiempo contra el frío primaveral; trasplantar con cepellón completo a pleno sol sin romper tierra.",
     "id": 65,
     "image_path": "images/zucchini.jpg"
   },
@@ -1150,9 +1150,9 @@
       12
     ],
     "harvest_days": 120,
-    "removal_type": "Directa",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "stock": 30,
-    "observations": "Mezcla de variedades rastreras y de mata. Plantar a pleno sol con buen compost; cosechar escalonadamente según el tamaño y tipo de fruto.",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Germinar en maceta individual de 150-200g y trasplantar con todo el pan de tierra en hoyos con buen compost.",
     "id": 66,
     "image_path": "images/zucchini.jpg"
   },
@@ -1166,9 +1166,9 @@
       12
     ],
     "harvest_days": 60,
-    "removal_type": "Directa",
+    "removal_type": "Acepta maceta (150-200g) o directa",
     "stock": 15,
-    "observations": "Planta compacta ideal para huertas familiares pequeñas. Cosechar los zapallitos verdes redondos mientras estén tiernos (tamaño pelota de tenis) para no agotar la planta.",
+    "observations": "🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy práctico en maceta inicial de 150-200g para tener plantines vigorosos listos para pasar a tierra con cepellón intacto.",
     "id": 67,
     "image_path": "images/zucchini.jpg"
   }

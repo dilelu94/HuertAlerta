@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 20 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Aromática y muy decorativa. Sensible al frío.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Exige calor. Trasplantar con cepellón entero cuando la planta mida 10-12 cm a pleno sol.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~100 días
 * 📦 **Stock disponible:** 30 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Agosto, Septiembre
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Cabeza densa morada rica en antioxidantes. Mantener la humedad pareja para evitar que la cabeza se parta; ideal cosechar cuando se sienta firme al tacto.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Desarrollar un plantín firme en maceta durante 4-5 semanas; trasplantar a tierra enterrando hasta la base de las hojas.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

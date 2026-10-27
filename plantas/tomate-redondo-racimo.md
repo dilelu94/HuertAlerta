@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~90 días
 * 📦 **Stock disponible:** 1 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Ideal para ensaladas. Requiere buen tutorado.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Indispensable inicio en macetita para llegar a primavera con planta robusta lista para tutorar en tierra.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

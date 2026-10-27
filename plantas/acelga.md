@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~70 días
 * 📦 **Stock disponible:** 30 semillas / unidades
 * 📅 **Meses de siembra:** Enero, Febrero, Marzo, Abril, Mayo, Junio, Julio, Agosto, Septiembre, Octubre, Noviembre, Diciembre
-* ⚠️ **Método de siembra / Desplante:** Continuo (Corte de hojas)
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Cosechar las hojas externas para que siga produciendo.
+> 🪴 Acepta maceta primero (100-200g) o directa a tierra. Tolera muy bien el trasplante si no se desmorona el pan de tierra. Cosechar hojas externas para producción continua.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

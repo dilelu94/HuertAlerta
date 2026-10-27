@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~40 días
 * 📦 **Stock disponible:** 20 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Marzo, Abril, Mayo
-* ⚠️ **Método de siembra / Desplante:** Directa
+* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
 
 ---
 
 ### 📝 Observaciones y Tips
-> Tiende a espigar rápido con calor. Sembrar escalonado.
+> 🌱 Siembra directa a tierra recomendada. Raíz pivotante que si se estresa induce floración prematura. Si se usa maceta de 100-200g, sembrar 3-5 semillas juntas y pasar a tierra con cepellón entero a las 2 semanas.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

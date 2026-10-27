@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 5 semillas / unidades
 * 📅 **Meses de siembra:** Septiembre, Octubre, Noviembre, Diciembre
-* ⚠️ **Método de siembra / Desplante:** Directa
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (150-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Crecimiento arbustivo muy productivo. Cosechar los calabacines tiernos (15-20 cm) cada 2 o 3 días para estimular la floración continua.
+> 🪴 Acepta maceta primero (150-200g) o directa a tierra. En maceta de 150-200g germina en 5 días; trasplantar a tierra con 2 hojas verdaderas y cepellón intacto a pleno sol.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

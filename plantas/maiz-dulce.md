@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~80 días
 * 📦 **Stock disponible:** 12 semillas / unidades
 * 📅 **Meses de siembra:** Octubre, Noviembre, Diciembre, Enero
-* ⚠️ **Método de siembra / Desplante:** Desplante por cosecha
+* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
 
 ---
 
 ### 📝 Observaciones y Tips
-> Plantar en bloques para asegurar una buena polinización.
+> 🌱 Siembra directa a tierra recomendada. Sembrar en bloques en tierra para polinización por viento. Si se inicia en maceta, trasplantar antes de los 15 días con todo el cepellón.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

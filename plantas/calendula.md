@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 1 semillas / unidades
 * 📅 **Meses de siembra:** Marzo, Abril, Mayo, Agosto, Septiembre, Octubre
-* ⚠️ **Método de siembra / Desplante:** Directa o almácigo
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Flor comestible y medicinal. Atrae polinizadores y repele pulgones.
+> 🪴 Acepta maceta primero (100-200g) o directa a tierra. Germina con gran facilidad; trasplantar a tierra con 4 hojas verdaderas y cepellón firme. Repele pulgones.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

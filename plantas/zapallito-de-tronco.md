@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 15 semillas / unidades
 * 📅 **Meses de siembra:** Septiembre, Octubre, Noviembre, Diciembre
-* ⚠️ **Método de siembra / Desplante:** Directa
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (150-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Planta compacta ideal para huertas familiares pequeñas. Cosechar los zapallitos verdes redondos mientras estén tiernos (tamaño pelota de tenis) para no agotar la planta.
+> 🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy práctico en maceta inicial de 150-200g para tener plantines vigorosos listos para pasar a tierra con cepellón intacto.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

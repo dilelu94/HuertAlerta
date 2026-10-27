@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~120 días
 * 📦 **Stock disponible:** 15 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre
-* ⚠️ **Método de siembra / Desplante:** Directa
+* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
 
 ---
 
 ### 📝 Observaciones y Tips
-> Semillas aromáticas usadas en repostería.
+> 🌱 Directa a tierra recomendada o maceta con cepellón intacto. Pertenece a las apiáceas con raíz delicada; si se inicia en maceta, pasar a tierra rápido sin desmoronar la tierra.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

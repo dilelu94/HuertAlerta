@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~65 días
 * 📦 **Stock disponible:** 11 semillas / unidades
 * 📅 **Meses de siembra:** Marzo, Abril, Mayo, Agosto, Septiembre
-* ⚠️ **Método de siembra / Desplante:** Siembra directa superficial (semilla muy fina) o almácigo
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Se aprovechan hojas (como espinaca) y pequeños frutos rojos. Requiere clima fresco, se espiga con el calor intenso del verano.
+> 🪴 Acepta maceta primero (100-200g) o directa a tierra. Trasplantar con cepellón intacto cuando tenga 4 hojas. Requiere clima fresco, se espiga con calor intenso.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

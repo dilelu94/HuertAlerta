@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~365 días
 * 📦 **Stock disponible:** 200 semillas / unidades
 * 📅 **Meses de siembra:** Mayo, Junio, Julio
-* ⚠️ **Método de siembra / Desplante:** Perenne
+* ⚠️ **Método de siembra / Desplante:** Maceta o contenedor inicial
 
 ---
 
 ### 📝 Observaciones y Tips
-> Plantas perennes (stock de seguridad 50 c/u).
+> 🪴 Maceta inicial profunda o contenedor primero. Mantener en maceta hasta formar buen sistema radicular leñoso antes de llevar a tierra definitiva.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

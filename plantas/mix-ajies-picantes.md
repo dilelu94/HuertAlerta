@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~100 días
 * 📦 **Stock disponible:** 1 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Variedades picantes variadas. Manejar semillas con cuidado.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas lentas en brotar. Criar en maceta protegida y pasar a tierra con cepellón intacto al inicio del verano.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

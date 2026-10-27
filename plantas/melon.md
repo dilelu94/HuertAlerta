@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~100 días
 * 📦 **Stock disponible:** 15 semillas / unidades
 * 📅 **Meses de siembra:** Septiembre, Octubre, Noviembre, Diciembre
-* ⚠️ **Método de siembra / Desplante:** Directa (a golpes)
+* ⚠️ **Método de siembra / Desplante:** Acepta maceta (150-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Planta rastrera que adora el pleno sol. Reducir el riego en las últimas semanas de maduración para concentrar los azúcares y evitar que el fruto se raje.
+> 🪴 Acepta maceta primero (150-200g) o directa a tierra. Muy recomendado en maceta para sembrar a fines de invierno bajo techo y ganar un mes; trasplantar con cepellón intacto a pleno sol.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

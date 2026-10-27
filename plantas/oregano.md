@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~90 días
 * 📦 **Stock disponible:** 40 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre, Febrero, Marzo, Abril
-* ⚠️ **Método de siembra / Desplante:** Almácigo o división
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Perenne. Muy rústico y fácil de cultivar.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Semillas diminutas; criar en maceta protegida hasta formar plantita leñosa antes de plantar en tierra. Perenne y rústica.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

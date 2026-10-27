@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~100 días
 * 📦 **Stock disponible:** 30 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Agosto, Septiembre
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Forma cabezas compactas y pesadas. Requiere tierra bien abonada y rica en nitrógeno; proteger de la oruga de la col con aromáticas compañeras.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Permite cuidar plantines contra orugas y babosas antes de llevar a tierra definitiva a 40 cm de distancia.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

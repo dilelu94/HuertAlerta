@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~110 días
 * 📦 **Stock disponible:** 60 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Mayo
-* ⚠️ **Método de siembra / Desplante:** Desplante por cosecha
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Necesita un suelo firme y buen aporte de nitrógeno.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Facilita proteger el plantín las primeras semanas; trasplantar a tierra firme con buen abono a 40 cm de distancia.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~60 días
 * 📦 **Stock disponible:** 80 semillas / unidades
 * 📅 **Meses de siembra:** Febrero, Marzo, Abril, Mayo, Agosto, Septiembre, Octubre
-* ⚠️ **Método de siembra / Desplante:** Almácigo o directa
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) o directa
 
 ---
 
 ### 📝 Observaciones y Tips
-> Hojas suaves y mantecosas que forman cogollo tierno. Requiere riego constante y suelo fresco; cosechar temprano por la mañana para conservar máxima turgencia.
+> 🪴 Ideal en maceta primero (100-200g) o directa a tierra. El almácigo en maceta permite seleccionar plantines vigorosos y trasplantar a tierra con 4-5 hojas verdaderas con cepellón intacto.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

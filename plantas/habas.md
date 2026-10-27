@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~105 días
 * 📦 **Stock disponible:** 12 semillas / unidades
 * 📅 **Meses de siembra:** Marzo, Abril, Mayo, Junio, Julio, Agosto
-* ⚠️ **Método de siembra / Desplante:** Siembra directa (a 3-5 cm de profundidad)
+* ⚠️ **Método de siembra / Desplante:** Directa a tierra recomendada
 
 ---
 
 ### 📝 Observaciones y Tips
-> Tolera muy bien el frío y aporta nitrógeno a la tierra. Dejar 15-20 cm de separación entre plantas.
+> 🌱 Siembra directa a tierra recomendada. Semilla grande que desarrolla raíz profunda rápidamente. Si se usa maceta, pasar a tierra a los 10 días con cepellón entero. Tolera frío.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)

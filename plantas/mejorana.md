@@ -8,11 +8,11 @@
 * 🕒 **Tiempo hasta la cosecha:** ~80 días
 * 📦 **Stock disponible:** 40 semillas / unidades
 * 📅 **Meses de siembra:** Agosto, Septiembre, Octubre, Noviembre, Marzo, Abril
-* ⚠️ **Método de siembra / Desplante:** Almácigo
+* ⚠️ **Método de siembra / Desplante:** Ideal en maceta (100-200g) / almácigo
 
 ---
 
 ### 📝 Observaciones y Tips
-> Perenne. Aroma suave y dulce, similar al orégano.
+> 🪴 Ideal en maceta primero (100-200g) o almácigo. Iniciar en maceta para cuidar las plántulas iniciales y pasar a tierra a pleno sol cuando alcancen 8-10 cm.
 
 [⬅ Volver al listado en HuertAlerta](https://github.com/dilelu94/HuertAlerta)
